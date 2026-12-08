@@ -5,7 +5,7 @@
 
 ## Current acceptance and unresolved evidence
 
-- Operator-reported Pi 4 (4 GB), Raspberry Pi OS Lite ARM64 (Debian 13), 128 GB microSD; initial bootstrap and SSH passed in November. Current network availability and power health require requalification.
+- Operator-reported Pi 4 (4 GB), Raspberry Pi OS Lite ARM64 (Debian 13), 128 GB microSD; initial bootstrap and SSH passed in November. [01A host recovery audit, 2026-12-08](evidence/TAPO-INSTANCE-01A-HOST-AUDIT.md): current host, Wi-Fi, dual-workstation SSH and power checks PASS on supplied evidence. Reboot/DHCP resilience, exact updated-source tests and Pi-side camera authentication/decode remain OPEN.
 - Fedora RTSP one-frame decode and ONVIF discovery passed; see [B.1](evidence/TAPO-0.1B.1.md) and [B.2](evidence/TAPO-0.1B.2.md).
 - B.3: operator terminal reported 13 tests executed (final unittest OK marker absent). GetStatus on first eligible media profile raised ONVIFOperationException: 0/5 samples, 0 valid positions, 0 movement states, 0 device UTC timestamps; no retry or movement. The result is HOLD; request encoding, profile applicability, SOAP fault classification and device/firmware support remain unresolved. It is not proof that the camera lacks GetStatus. No exact operator checkout SHA supplied.
 - All timestamps in existing reports are host receipt unless explicitly identified as device declarations. No Chronograf/Chronon admission, physical execution authority or calibrated limits.
