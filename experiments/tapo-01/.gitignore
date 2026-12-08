@@ -1,0 +1,4 @@
+# Local generated Python artifacts; never commit runtime credentials or evidence.
+__pycache__/
+*.py[cod]
+.venv/
