@@ -1,0 +1,12 @@
+{
+  "meta_group": {
+    "domain_id_str": "01_foundation",
+    "dynamics_profile_id_str": "tapo_c220_partial",
+    "file_role_enum": "ACTUATION_DYNAMICS_MODEL",
+    "version_semver_str": "0.1.0",
+    "evidence_status_enum": "UNVERIFIED"
+  },
+  "actuator_model_dynamics_map": {},
+  "joint_dynamics_map": {},
+  "safety_envelopes_map": {}
+}

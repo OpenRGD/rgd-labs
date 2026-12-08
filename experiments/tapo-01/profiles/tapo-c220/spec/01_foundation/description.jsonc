@@ -1,0 +1,52 @@
+{
+  "meta_group": {
+    "model_id_str": "tapo_c220",
+    "species_name_str": "Tapo C220",
+    "manufacturer_str": "TP-Link",
+    "version_semver_str": "0.1.0",
+    "domain_id_str": "01_foundation",
+    "evidence_status_enum": "PROPOSED_PARTIAL",
+    "related_files_map": {
+      "actuation_dynamics_ref_str": "01_foundation/actuation_dynamics.jsonc"
+    }
+  },
+  "embodiment_config": {
+    "root_link_ref_str": "base_link",
+    "unit_system_enum": "SI_METRIC"
+  },
+  "kinematic_chain_list": [
+    {
+      "link_id_str": "base_link"
+    },
+    {
+      "link_id_str": "pan_link"
+    },
+    {
+      "link_id_str": "camera_head_link"
+    }
+  ],
+  "joint_topology_map": {
+    "pan_joint": {
+      "type_enum": "REVOLUTE",
+      "semantic_label_str": "pan",
+      "connectivity": {
+        "parent_link_ref_str": "base_link",
+        "child_link_ref_str": "pan_link"
+      }
+    },
+    "tilt_joint": {
+      "type_enum": "REVOLUTE",
+      "semantic_label_str": "tilt",
+      "connectivity": {
+        "parent_link_ref_str": "pan_link",
+        "child_link_ref_str": "camera_head_link"
+      }
+    }
+  },
+  "sensors_mounting_map": {
+    "camera_main": {
+      "device_type_enum": "CAMERA",
+      "parent_frame_ref_str": "camera_head_link"
+    }
+  }
+}

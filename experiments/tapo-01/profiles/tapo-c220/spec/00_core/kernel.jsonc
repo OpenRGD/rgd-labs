@@ -1,0 +1,17 @@
+{
+  "meta_group": {
+    "id": "did:rgd:tapo_c220_model_candidate",
+    "kernel_profile_id_str": "tapo_c220_foundation_candidate",
+    "version_semver_str": "0.1.0",
+    "rgd_schema_ref_str": "rgd_schema.jsonc",
+    "rgd_version_semver_str": "0.2.0"
+  },
+  "foundation_introspection": {
+    "description_file_ref_str": "01_foundation/description.jsonc",
+    "actuation_dynamics_file_ref_str": "01_foundation/actuation_dynamics.jsonc"
+  },
+  "module_loading_order_list": [
+    "01_foundation/description.jsonc",
+    "01_foundation/actuation_dynamics.jsonc"
+  ]
+}
